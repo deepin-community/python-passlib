@@ -1,3 +1,55 @@
+python-passlib (1.7.4-6) unstable; urgency=medium
+
+  * Team upload.
+  * Take patch from fork suggesting in #1099184
+    to remove usage of python3-pkg-resources (Closes: #1083674)
+
+ -- Alexandre Detiste <tchet@debian.org>  Mon, 10 Mar 2025 11:40:31 +0100
+
+python-passlib (1.7.4-5) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Alexandre Detiste ]
+  * Remove useless patch (it's "future" that was removed, not "__future__").
+
+  [ Colin Watson ]
+  * Use importlib.metadata to get bcrypt version (closes: #1082011).
+  * Use importlib.metadata to get argon2 version.
+  * Build-depend on python3-bcrypt.
+  * Accept legacycrypt as an alternative to crypt (closes: #1090282).
+
+ -- Colin Watson <cjwatson@debian.org>  Sun, 02 Mar 2025 17:03:02 +0000
+
+python-passlib (1.7.4-4) unstable; urgency=medium
+
+  * Team upload.
+  * Add py3.12-use-raw-strings-to-avoid-warning.patch.
+  * Add py3.12-avoid-utcfromtimestamp.patch.
+  * Add py3.12-do-not-use-__future__.patch.
+
+ -- Thomas Goirand <zigo@debian.org>  Sat, 23 Dec 2023 13:11:12 +0100
+
+python-passlib (1.7.4-3) unstable; urgency=medium
+
+  [ Debian Janitor ]
+  * Re-export upstream signing key without extra signatures.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Sun, 16 Oct 2022 23:37:01 +0100
+
+python-passlib (1.7.4-2) unstable; urgency=medium
+
+  * Team upload.
+  * Depend on python3-pkg-resources. (Closes: #992177)
+  * Add autopkgtest to check if the library can actually be imported.
+  * Use pytest instead of nose. (Closes: #1018550)
+  * Set debhelper compatibility level to 13.
+  * Set Standards-Version to 4.6.1.
+  * Fix blowfish's base.py filename in d/copyright.
+  * Fix indentation error in d/changelog for version 1.7.2-1.
+
+ -- Emanuele Rocca <ema@debian.org>  Mon, 26 Sep 2022 22:04:29 +0200
+
 python-passlib (1.7.4-1) unstable; urgency=medium
 
   [ Ondřej Nový ]
@@ -36,7 +88,7 @@ python-passlib (1.7.2-1) unstable; urgency=medium
   * Convert git repository from git-dpm to gbp layout
   * Use debhelper-compat instead of debian/compat.
 
-  -- Emmanuel Arias <eamanu@yaerobi.com>  Tue, 04 Feb 2020 17:18:19 -0300
+ -- Emmanuel Arias <eamanu@yaerobi.com>  Tue, 04 Feb 2020 17:18:19 -0300
 
 python-passlib (1.7.1-1) unstable; urgency=medium
 
