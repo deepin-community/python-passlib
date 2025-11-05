@@ -40,7 +40,7 @@ License: Aki-Yoshida
  converted to python Jun 2009
  by Eli Collins
 
-Files: passlib/utils/_blowfish/base.py
+Files: passlib/crypto/_blowfish/base.py
 Copyright: 2006 Damien Miller <djm@mindrot.org>
 License: Damien-Miller
  Copyright (c) 2006 Damien Miller <djm@mindrot.org>

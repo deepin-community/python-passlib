@@ -1,0 +1,7 @@
+0001-no-nose.patch
+py3.12-use-raw-strings-to-avoid-warning.patch
+py3.12-avoid-utcfromtimestamp.patch
+bcrypt-version-importlib-metadata.patch
+argon2-version-importlib-metadata.patch
+legacycrypt.patch
+6a672f621d1bf39970df3b30692e035928aafbe1.patch
